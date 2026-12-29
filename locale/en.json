@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt NUL guard",
+    "description": "Replaces U+0000 in tool results and admitted user messages with a visible <NUL> marker, so provider gateways never reject a request for containing a NUL character."
+  }
+}

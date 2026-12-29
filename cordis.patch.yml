@@ -1,0 +1,4 @@
+- insert:
+    - id: prompt-nul-guard
+      name: dsh-prompt-nul-guard
+      config: {}
